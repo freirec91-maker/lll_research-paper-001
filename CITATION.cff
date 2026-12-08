@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the technical report using the preferred citation."
+title: "Evaluating Learned Segmentation: Boundary Credit Assignment, Baseline Sensitivity, and Generalization in a Small-Scale Synthetic Study"
+authors:
+  - family-names: Freire
+    given-names: Cesar
+    affiliation: Lazarus Language Labs
+version: "1.0"
+license: CC-BY-4.0
+preferred-citation:
+  type: report
+  title: "Evaluating Learned Segmentation: Boundary Credit Assignment, Baseline Sensitivity, and Generalization in a Small-Scale Synthetic Study"
+  authors:
+    - family-names: Freire
+      given-names: Cesar
+  institution:
+    name: Lazarus Language Labs
+  year: 2026
